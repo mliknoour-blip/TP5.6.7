@@ -1,0 +1,7 @@
+# Project exclude paths
+/assistant-service/target/
+/calcul-service/target/
+/config-service/target/
+/eureka-service/target/
+/gateway-service/target/
+/historique-service/target/
